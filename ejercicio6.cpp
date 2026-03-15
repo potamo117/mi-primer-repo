@@ -37,5 +37,6 @@ int main() {
     }
 
     archivo.close();
+    cout<<"\nFunciona correctamente :D";
     return 0;
 }
